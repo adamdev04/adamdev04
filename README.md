@@ -40,11 +40,6 @@ AI & Data Science Master's Student | Data Engineering Enthusiast
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-## 📂 Projects
-
-- FindColoc.ma — Full Stack Housing Platform
-- FSTASK — University Task Management System
-
 ## 🎯 Areas of Interest
 
 - Financial Data Engineering
